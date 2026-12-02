@@ -1,0 +1,8 @@
+# The app lives in canopycrm/; publish that folder (no build step).
+[build]
+  publish = "canopycrm"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
