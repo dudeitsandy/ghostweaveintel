@@ -790,29 +790,29 @@ input[type=checkbox]{accent-color:var(--green-600);width:13px;height:13px;flex-s
 const TODAY = new Date('2026-03-20');
 
 const brands = [
-  { id:'b1', name:'Broken Coast', category:'Premium Flower', province:'BC', repId:'r1', skus:14, activeStores:28, status:'active', logo:'BC', color:'#2e7a19', revenue30d:92400, units30d:3510, revenuePrev:82100, rank:1 },
-  { id:'b2', name:'Tantalus Labs', category:'Sun-grown Flower', province:'BC', repId:'r2', skus:11, activeStores:24, status:'active', logo:'TL', color:'#185FA5', revenue30d:78300, units30d:2940, revenuePrev:71200, rank:2 },
-  { id:'b3', name:'Whistler Cannabis', category:'Organic Premium', province:'BC', repId:'r1', skus:9, activeStores:18, status:'active', logo:'WC', color:'#0F6E56', revenue30d:64800, units30d:2420, revenuePrev:67000, rank:3 },
-  { id:'b4', name:'General Admission', category:'Value Flower', province:'BC', repId:'r3', skus:10, activeStores:26, status:'active', logo:'GA', color:'#854F0B', revenue30d:56200, units30d:3180, revenuePrev:48900, rank:4 },
-  { id:'b5', name:'SHRED', category:'Milled Flower / Pre-rolls', province:'BC', repId:'r2', skus:8, activeStores:22, status:'active', logo:'SH', color:'#E63946', revenue30d:51800, units30d:4200, revenuePrev:44600, rank:5 },
-  { id:'b6', name:'Spinach', category:'Mid-range Flower / Vapes', province:'BC', repId:'r3', skus:12, activeStores:25, status:'active', logo:'SP', color:'#6B21A8', revenue30d:48100, units30d:2870, revenuePrev:46500, rank:6 },
-  { id:'b7', name:'Jeeter', category:'Infused Pre-rolls', province:'CA', repId:'r1', skus:6, activeStores:15, status:'active', logo:'JT', color:'#F97316', revenue30d:38900, units30d:1680, revenuePrev:28400, rank:7 },
-  { id:'b8', name:'Grön', category:'Edibles / Gummies', province:'BC', repId:'r2', skus:8, activeStores:20, status:'active', logo:'GR', color:'#059669', revenue30d:29600, units30d:2240, revenuePrev:25100, rank:8 },
+  { id:'b1', name:'Driftwood Coast', category:'Premium Flower', province:'BC', repId:'r1', skus:14, activeStores:28, status:'active', logo:'DC', color:'#2e7a19', revenue30d:92400, units30d:3510, revenuePrev:82100, rank:1 },
+  { id:'b2', name:'Summit Sun Labs', category:'Sun-grown Flower', province:'BC', repId:'r2', skus:11, activeStores:24, status:'active', logo:'SS', color:'#185FA5', revenue30d:78300, units30d:2940, revenuePrev:71200, rank:2 },
+  { id:'b3', name:'Alpine Ridge Organics', category:'Organic Premium', province:'BC', repId:'r1', skus:9, activeStores:18, status:'active', logo:'AR', color:'#0F6E56', revenue30d:64800, units30d:2420, revenuePrev:67000, rank:3 },
+  { id:'b4', name:'Open Field', category:'Value Flower', province:'BC', repId:'r3', skus:10, activeStores:26, status:'active', logo:'OF', color:'#854F0B', revenue30d:56200, units30d:3180, revenuePrev:48900, rank:4 },
+  { id:'b5', name:'Grinder Co.', category:'Milled Flower / Pre-rolls', province:'BC', repId:'r2', skus:8, activeStores:22, status:'active', logo:'GC', color:'#E63946', revenue30d:51800, units30d:4200, revenuePrev:44600, rank:5 },
+  { id:'b6', name:'Greenhouse Nine', category:'Mid-range Flower / Vapes', province:'BC', repId:'r3', skus:12, activeStores:25, status:'active', logo:'G9', color:'#6B21A8', revenue30d:48100, units30d:2870, revenuePrev:46500, rank:6 },
+  { id:'b7', name:'Twister', category:'Infused Pre-rolls', province:'CA', repId:'r1', skus:6, activeStores:15, status:'active', logo:'TW', color:'#F97316', revenue30d:38900, units30d:1680, revenuePrev:28400, rank:7 },
+  { id:'b8', name:'Bloom Bites', category:'Edibles / Gummies', province:'BC', repId:'r2', skus:8, activeStores:20, status:'active', logo:'BB', color:'#059669', revenue30d:29600, units30d:2240, revenuePrev:25100, rank:8 },
 ];
 
 const stores = [
-  { id:'s1', name:'Sessions Cannabis Robson', chain:'Sessions', city:'Vancouver', region:'Metro Van', rep:'r1', brandIds:['b1','b2','b3','b4','b5','b6','b7'], skus:18, lastVisit:'2026-03-18', status:'active', revenue30d:34200, units30d:1140, tier:'A', stockDays:8, pendingSamples:1 },
-  { id:'s2', name:'Spiritleaf Kitsilano', chain:'Spiritleaf', city:'Vancouver', region:'Metro Van', rep:'r1', brandIds:['b1','b2','b4','b5','b6','b8'], skus:15, lastVisit:'2026-03-15', status:'active', revenue30d:28400, units30d:940, tier:'A', stockDays:6, pendingSamples:2 },
-  { id:'s3', name:'Canna Cabana Hastings', chain:'Canna Cabana', city:'Vancouver', region:'Metro Van', rep:'r2', brandIds:['b1','b2','b3','b4','b5','b6','b7','b8'], skus:22, lastVisit:'2026-03-12', status:'active', revenue30d:31800, units30d:1060, tier:'A', stockDays:4, pendingSamples:3 },
-  { id:'s4', name:'Tokyo Smoke Gastown', chain:'Tokyo Smoke', city:'Vancouver', region:'Metro Van', rep:'r2', brandIds:['b1','b2','b3','b7'], skus:12, lastVisit:'2026-03-16', status:'active', revenue30d:24100, units30d:800, tier:'A', stockDays:7, pendingSamples:0 },
-  { id:'s5', name:'BC Cannabis Store Broadway', chain:'BC Cannabis Store', city:'Vancouver', region:'Metro Van', rep:'r1', brandIds:['b1','b2','b3','b4','b5','b6','b7','b8'], skus:24, lastVisit:'2026-03-10', status:'active', revenue30d:38600, units30d:1290, tier:'A', stockDays:3, pendingSamples:2 },
-  { id:'s6', name:'Canna Cabana Victoria', chain:'Canna Cabana', city:'Victoria', region:'Vancouver Island', rep:'r1', brandIds:['b1','b2','b3','b4','b5','b6','b8'], skus:19, lastVisit:'2026-03-14', status:'active', revenue30d:29200, units30d:970, tier:'A', stockDays:5, pendingSamples:1 },
-  { id:'s7', name:'Sessions Cannabis Nanaimo', chain:'Sessions', city:'Nanaimo', region:'Vancouver Island', rep:'r3', brandIds:['b1','b4','b5','b6'], skus:10, lastVisit:'2026-03-05', status:'active', revenue30d:16800, units30d:560, tier:'B', stockDays:3, pendingSamples:2 },
-  { id:'s8', name:'BC Cannabis Store Victoria', chain:'BC Cannabis Store', city:'Victoria', region:'Vancouver Island', rep:'r3', brandIds:['b1','b2','b3','b4','b5','b6','b7','b8'], skus:20, lastVisit:'2026-03-08', status:'active', revenue30d:26400, units30d:880, tier:'A', stockDays:4, pendingSamples:1 },
-  { id:'s9', name:'Spiritleaf Langley', chain:'Spiritleaf', city:'Langley', region:'Fraser Valley', rep:'r2', brandIds:['b1','b2','b4','b5','b6','b8'], skus:14, lastVisit:'2026-03-02', status:'active', revenue30d:19200, units30d:640, tier:'B', stockDays:2, pendingSamples:3 },
-  { id:'s10', name:'Canna Cabana Abbotsford', chain:'Canna Cabana', city:'Abbotsford', region:'Fraser Valley', rep:'r3', brandIds:['b1','b4','b5','b6'], skus:11, lastVisit:'2026-02-28', status:'watch', revenue30d:14600, units30d:490, tier:'B', stockDays:1, pendingSamples:2 },
-  { id:'s11', name:'BC Cannabis Store Chilliwack', chain:'BC Cannabis Store', city:'Chilliwack', region:'Fraser Valley', rep:'r2', brandIds:['b1','b2','b4','b5','b6'], skus:12, lastVisit:'2026-03-01', status:'active', revenue30d:15800, units30d:530, tier:'B', stockDays:2, pendingSamples:1 },
-  { id:'s12', name:'Tokyo Smoke Surrey', chain:'Tokyo Smoke', city:'Surrey', region:'Fraser Valley', rep:'r3', brandIds:['b2','b3','b5','b7','b8'], skus:9, lastVisit:'2026-02-22', status:'watch', revenue30d:11400, units30d:380, tier:'C', stockDays:1, pendingSamples:4 },
+  { id:'s1', name:'Halfmoon Cannabis Robson', chain:'Halfmoon', city:'Vancouver', region:'Metro Van', rep:'r1', brandIds:['b1','b2','b3','b4','b5','b6','b7'], skus:18, lastVisit:'2026-03-18', status:'active', revenue30d:34200, units30d:1140, tier:'A', stockDays:8, pendingSamples:1 },
+  { id:'s2', name:'Cedarleaf Kitsilano', chain:'Cedarleaf', city:'Vancouver', region:'Metro Van', rep:'r1', brandIds:['b1','b2','b4','b5','b6','b8'], skus:15, lastVisit:'2026-03-15', status:'active', revenue30d:28400, units30d:940, tier:'A', stockDays:6, pendingSamples:2 },
+  { id:'s3', name:'Green Cabin Hastings', chain:'Green Cabin', city:'Vancouver', region:'Metro Van', rep:'r2', brandIds:['b1','b2','b3','b4','b5','b6','b7','b8'], skus:22, lastVisit:'2026-03-12', status:'active', revenue30d:31800, units30d:1060, tier:'A', stockDays:4, pendingSamples:3 },
+  { id:'s4', name:'Lantern Leaf Gastown', chain:'Lantern Leaf', city:'Vancouver', region:'Metro Van', rep:'r2', brandIds:['b1','b2','b3','b7'], skus:12, lastVisit:'2026-03-16', status:'active', revenue30d:24100, units30d:800, tier:'A', stockDays:7, pendingSamples:0 },
+  { id:'s5', name:'Coastline Cannabis Co. Broadway', chain:'Coastline Cannabis Co.', city:'Vancouver', region:'Metro Van', rep:'r1', brandIds:['b1','b2','b3','b4','b5','b6','b7','b8'], skus:24, lastVisit:'2026-03-10', status:'active', revenue30d:38600, units30d:1290, tier:'A', stockDays:3, pendingSamples:2 },
+  { id:'s6', name:'Green Cabin Victoria', chain:'Green Cabin', city:'Victoria', region:'Vancouver Island', rep:'r1', brandIds:['b1','b2','b3','b4','b5','b6','b8'], skus:19, lastVisit:'2026-03-14', status:'active', revenue30d:29200, units30d:970, tier:'A', stockDays:5, pendingSamples:1 },
+  { id:'s7', name:'Halfmoon Cannabis Nanaimo', chain:'Halfmoon', city:'Nanaimo', region:'Vancouver Island', rep:'r3', brandIds:['b1','b4','b5','b6'], skus:10, lastVisit:'2026-03-05', status:'active', revenue30d:16800, units30d:560, tier:'B', stockDays:3, pendingSamples:2 },
+  { id:'s8', name:'Coastline Cannabis Co. Victoria', chain:'Coastline Cannabis Co.', city:'Victoria', region:'Vancouver Island', rep:'r3', brandIds:['b1','b2','b3','b4','b5','b6','b7','b8'], skus:20, lastVisit:'2026-03-08', status:'active', revenue30d:26400, units30d:880, tier:'A', stockDays:4, pendingSamples:1 },
+  { id:'s9', name:'Cedarleaf Langley', chain:'Cedarleaf', city:'Langley', region:'Fraser Valley', rep:'r2', brandIds:['b1','b2','b4','b5','b6','b8'], skus:14, lastVisit:'2026-03-02', status:'active', revenue30d:19200, units30d:640, tier:'B', stockDays:2, pendingSamples:3 },
+  { id:'s10', name:'Green Cabin Abbotsford', chain:'Green Cabin', city:'Abbotsford', region:'Fraser Valley', rep:'r3', brandIds:['b1','b4','b5','b6'], skus:11, lastVisit:'2026-02-28', status:'watch', revenue30d:14600, units30d:490, tier:'B', stockDays:1, pendingSamples:2 },
+  { id:'s11', name:'Coastline Cannabis Co. Chilliwack', chain:'Coastline Cannabis Co.', city:'Chilliwack', region:'Fraser Valley', rep:'r2', brandIds:['b1','b2','b4','b5','b6'], skus:12, lastVisit:'2026-03-01', status:'active', revenue30d:15800, units30d:530, tier:'B', stockDays:2, pendingSamples:1 },
+  { id:'s12', name:'Lantern Leaf Surrey', chain:'Lantern Leaf', city:'Surrey', region:'Fraser Valley', rep:'r3', brandIds:['b2','b3','b5','b7','b8'], skus:9, lastVisit:'2026-02-22', status:'watch', revenue30d:11400, units30d:380, tier:'C', stockDays:1, pendingSamples:4 },
 ];
 
 const reps = [
@@ -822,51 +822,51 @@ const reps = [
 ];
 
 const contacts = [
-  { id:'c1', name:'Ava Chen', role:'Buyer', storeId:'s1', email:'ava.chen@sessions.ca', phone:'604-555-0121', lastContact:'2026-03-18', influence:'High', notes:'Prefers premium brands, open to Jeeter' },
-  { id:'c2', name:'Marcus Wong', role:'Budtender', storeId:'s1', email:'m.wong@sessions.ca', phone:'604-555-0122', lastContact:'2026-03-18', influence:'Medium', notes:'Loves SHRED, great hand-seller' },
-  { id:'c3', name:'Priya Sharma', role:'Store Manager', storeId:'s2', email:'priya@spiritleaf.ca', phone:'604-555-0131', lastContact:'2026-03-15', influence:'High', notes:'Decision maker, interested in Grön launch' },
-  { id:'c4', name:'Jake Morrison', role:'Budtender', storeId:'s2', email:'jake.m@spiritleaf.ca', phone:'604-555-0132', lastContact:'2026-03-14', influence:'Medium', notes:'Vape specialist' },
-  { id:'c5', name:'Sarah Kim', role:'Buyer', storeId:'s3', email:'s.kim@cannacabana.ca', phone:'604-555-0141', lastContact:'2026-03-12', influence:'High', notes:'Volume buyer, wants competitive pricing' },
-  { id:'c6', name:'Tyler Oakes', role:'Budtender', storeId:'s3', email:'t.oakes@cannacabana.ca', phone:'604-555-0142', lastContact:'2026-03-11', influence:'Medium', notes:'Edibles expert, push Grön' },
-  { id:'c7', name:'Liam Foster', role:'Budtender', storeId:'s4', email:'liam@tokyosmoke.ca', phone:'604-555-0151', lastContact:'2026-03-16', influence:'Medium', notes:'Flower connoisseur, recommends Broken Coast' },
-  { id:'c8', name:'Emma Dubois', role:'Store Manager', storeId:'s4', email:'emma.d@tokyosmoke.ca', phone:'604-555-0152', lastContact:'2026-03-16', influence:'High', notes:'Key relationship, expanding shelf space' },
-  { id:'c9', name:'Nina Patel', role:'Buyer', storeId:'s5', email:'nina.p@bccs.ca', phone:'604-555-0161', lastContact:'2026-03-10', influence:'High', notes:'Government buyer, slow process but high volume' },
-  { id:'c10', name:'Chris Tanaka', role:'Budtender', storeId:'s5', email:'c.tanaka@bccs.ca', phone:'604-555-0162', lastContact:'2026-03-09', influence:'Low', notes:'New hire, needs education on portfolio' },
-  { id:'c11', name:'Raj Sidhu', role:'Store Manager', storeId:'s6', email:'raj@cannacabana.ca', phone:'250-555-0171', lastContact:'2026-03-14', influence:'High', notes:'Strong advocate, wants exclusive promos' },
-  { id:'c12', name:'Megan Lee', role:'Budtender', storeId:'s6', email:'megan.l@cannacabana.ca', phone:'250-555-0172', lastContact:'2026-03-13', influence:'Medium', notes:'Active on social, influences customers' },
-  { id:'c13', name:'Dan O\'Brien', role:'Buyer', storeId:'s7', email:'dan.o@sessions.ca', phone:'250-555-0181', lastContact:'2026-03-05', influence:'Medium', notes:'Conservative buyer, needs data to commit' },
-  { id:'c14', name:'Yuki Sato', role:'Budtender', storeId:'s8', email:'yuki.s@bccs.ca', phone:'250-555-0191', lastContact:'2026-03-08', influence:'Medium', notes:'Enthusiastic about new launches' },
-  { id:'c15', name:'Olivia Grant', role:'Store Manager', storeId:'s9', email:'olivia@spiritleaf.ca', phone:'604-555-0201', lastContact:'2026-03-02', influence:'High', notes:'Expanding store, good opportunity' },
-  { id:'c16', name:'Ethan Singh', role:'Budtender', storeId:'s9', email:'ethan.s@spiritleaf.ca', phone:'604-555-0202', lastContact:'2026-03-01', influence:'Low', notes:'Part-time, limited hours' },
-  { id:'c17', name:'Jordan Reeves', role:'Buyer', storeId:'s10', email:'jordan.r@cannacabana.ca', phone:'604-555-0211', lastContact:'2026-02-28', influence:'Medium', notes:'Price-sensitive, wants deals' },
-  { id:'c18', name:'Kayla Nguyen', role:'Budtender', storeId:'s10', email:'kayla.n@cannacabana.ca', phone:'604-555-0212', lastContact:'2026-02-26', influence:'Medium', notes:'Edible specialist' },
-  { id:'c19', name:'Sam Hartley', role:'Store Manager', storeId:'s11', email:'sam.h@bccs.ca', phone:'604-555-0221', lastContact:'2026-03-01', influence:'High', notes:'Government process, plan ahead' },
-  { id:'c20', name:'Alex Rivera', role:'Budtender', storeId:'s11', email:'alex.r@bccs.ca', phone:'604-555-0222', lastContact:'2026-02-28', influence:'Low', notes:'Knows concentrates well' },
-  { id:'c21', name:'Brooke Wilson', role:'Buyer', storeId:'s12', email:'brooke.w@tokyosmoke.ca', phone:'604-555-0231', lastContact:'2026-02-22', influence:'Medium', notes:'Needs follow-up, store underperforming' },
-  { id:'c22', name:'Dylan Park', role:'Budtender', storeId:'s12', email:'dylan.p@tokyosmoke.ca', phone:'604-555-0232', lastContact:'2026-02-20', influence:'Low', notes:'New to cannabis, eager to learn' },
-  { id:'c23', name:'Tessa Brown', role:'Budtender', storeId:'s7', email:'tessa.b@sessions.ca', phone:'250-555-0182', lastContact:'2026-03-04', influence:'Medium', notes:'Pre-roll specialist, push Jeeter' },
-  { id:'c24', name:'Noah Kim', role:'Budtender', storeId:'s8', email:'noah.k@bccs.ca', phone:'250-555-0192', lastContact:'2026-03-07', influence:'Medium', notes:'Cross-sells well with edibles' },
+  { id:'c1', name:'Ava Chen', role:'Buyer', storeId:'s1', email:'ava.chen@halfmoon.example', phone:'604-555-0121', lastContact:'2026-03-18', influence:'High', notes:'Prefers premium brands, open to Twister' },
+  { id:'c2', name:'Marcus Wong', role:'Budtender', storeId:'s1', email:'m.wong@halfmoon.example', phone:'604-555-0122', lastContact:'2026-03-18', influence:'Medium', notes:'Loves Grinder Co., great hand-seller' },
+  { id:'c3', name:'Priya Sharma', role:'Store Manager', storeId:'s2', email:'priya@cedarleaf.example', phone:'604-555-0131', lastContact:'2026-03-15', influence:'High', notes:'Decision maker, interested in Bloom Bites launch' },
+  { id:'c4', name:'Jake Morrison', role:'Budtender', storeId:'s2', email:'jake.m@cedarleaf.example', phone:'604-555-0132', lastContact:'2026-03-14', influence:'Medium', notes:'Vape specialist' },
+  { id:'c5', name:'Sarah Kim', role:'Buyer', storeId:'s3', email:'s.kim@greencabin.example', phone:'604-555-0141', lastContact:'2026-03-12', influence:'High', notes:'Volume buyer, wants competitive pricing' },
+  { id:'c6', name:'Tyler Oakes', role:'Budtender', storeId:'s3', email:'t.oakes@greencabin.example', phone:'604-555-0142', lastContact:'2026-03-11', influence:'Medium', notes:'Edibles expert, push Bloom Bites' },
+  { id:'c7', name:'Liam Foster', role:'Budtender', storeId:'s4', email:'liam@lanternleaf.example', phone:'604-555-0151', lastContact:'2026-03-16', influence:'Medium', notes:'Flower connoisseur, recommends Driftwood Coast' },
+  { id:'c8', name:'Emma Dubois', role:'Store Manager', storeId:'s4', email:'emma.d@lanternleaf.example', phone:'604-555-0152', lastContact:'2026-03-16', influence:'High', notes:'Key relationship, expanding shelf space' },
+  { id:'c9', name:'Nina Patel', role:'Buyer', storeId:'s5', email:'nina.p@coastline.example', phone:'604-555-0161', lastContact:'2026-03-10', influence:'High', notes:'Government buyer, slow process but high volume' },
+  { id:'c10', name:'Chris Tanaka', role:'Budtender', storeId:'s5', email:'c.tanaka@coastline.example', phone:'604-555-0162', lastContact:'2026-03-09', influence:'Low', notes:'New hire, needs education on portfolio' },
+  { id:'c11', name:'Raj Sidhu', role:'Store Manager', storeId:'s6', email:'raj@greencabin.example', phone:'250-555-0171', lastContact:'2026-03-14', influence:'High', notes:'Strong advocate, wants exclusive promos' },
+  { id:'c12', name:'Megan Lee', role:'Budtender', storeId:'s6', email:'megan.l@greencabin.example', phone:'250-555-0172', lastContact:'2026-03-13', influence:'Medium', notes:'Active on social, influences customers' },
+  { id:'c13', name:'Dan O\'Brien', role:'Buyer', storeId:'s7', email:'dan.o@halfmoon.example', phone:'250-555-0181', lastContact:'2026-03-05', influence:'Medium', notes:'Conservative buyer, needs data to commit' },
+  { id:'c14', name:'Yuki Sato', role:'Budtender', storeId:'s8', email:'yuki.s@coastline.example', phone:'250-555-0191', lastContact:'2026-03-08', influence:'Medium', notes:'Enthusiastic about new launches' },
+  { id:'c15', name:'Olivia Grant', role:'Store Manager', storeId:'s9', email:'olivia@cedarleaf.example', phone:'604-555-0201', lastContact:'2026-03-02', influence:'High', notes:'Expanding store, good opportunity' },
+  { id:'c16', name:'Ethan Singh', role:'Budtender', storeId:'s9', email:'ethan.s@cedarleaf.example', phone:'604-555-0202', lastContact:'2026-03-01', influence:'Low', notes:'Part-time, limited hours' },
+  { id:'c17', name:'Jordan Reeves', role:'Buyer', storeId:'s10', email:'jordan.r@greencabin.example', phone:'604-555-0211', lastContact:'2026-02-28', influence:'Medium', notes:'Price-sensitive, wants deals' },
+  { id:'c18', name:'Kayla Nguyen', role:'Budtender', storeId:'s10', email:'kayla.n@greencabin.example', phone:'604-555-0212', lastContact:'2026-02-26', influence:'Medium', notes:'Edible specialist' },
+  { id:'c19', name:'Sam Hartley', role:'Store Manager', storeId:'s11', email:'sam.h@coastline.example', phone:'604-555-0221', lastContact:'2026-03-01', influence:'High', notes:'Government process, plan ahead' },
+  { id:'c20', name:'Alex Rivera', role:'Budtender', storeId:'s11', email:'alex.r@coastline.example', phone:'604-555-0222', lastContact:'2026-02-28', influence:'Low', notes:'Knows concentrates well' },
+  { id:'c21', name:'Brooke Wilson', role:'Buyer', storeId:'s12', email:'brooke.w@lanternleaf.example', phone:'604-555-0231', lastContact:'2026-02-22', influence:'Medium', notes:'Needs follow-up, store underperforming' },
+  { id:'c22', name:'Dylan Park', role:'Budtender', storeId:'s12', email:'dylan.p@lanternleaf.example', phone:'604-555-0232', lastContact:'2026-02-20', influence:'Low', notes:'New to cannabis, eager to learn' },
+  { id:'c23', name:'Tessa Brown', role:'Budtender', storeId:'s7', email:'tessa.b@halfmoon.example', phone:'250-555-0182', lastContact:'2026-03-04', influence:'Medium', notes:'Pre-roll specialist, push Twister' },
+  { id:'c24', name:'Noah Kim', role:'Budtender', storeId:'s8', email:'noah.k@coastline.example', phone:'250-555-0192', lastContact:'2026-03-07', influence:'Medium', notes:'Cross-sells well with edibles' },
 ];
 
 const skus = [
   // listingRequirement = minimum units/week (BC-wide) to avoid BCLDB delist review
   // Flower 3.5g ~15/wk baseline; premium/larger formats lower; pre-rolls ~25/wk; edibles ~8/wk
-  { id:'sku1',  brandId:'b1', name:'Broken Coast Amnesia Haze 3.5g',      category:'Flower',         price:38.99, unitsWk:342, trend:12,  storeCount:28, listingRequirement:15  },
-  { id:'sku2',  brandId:'b1', name:'Broken Coast Ruxton 7g',               category:'Flower',         price:72.99, unitsWk:198, trend:6,   storeCount:22, listingRequirement:12  },
-  { id:'sku3',  brandId:'b2', name:'Tantalus Sunset Sherbert 3.5g',        category:'Flower',         price:28.99, unitsWk:310, trend:9,   storeCount:24, listingRequirement:15  },
-  { id:'sku4',  brandId:'b2', name:'Tantalus Skunk Haze 3.5g',             category:'Flower',         price:26.99, unitsWk:195, trend:-3,  storeCount:20, listingRequirement:200 }, // declining — set above unitsWk to flag
-  { id:'sku5',  brandId:'b3', name:'Whistler Bubba Kush 3.5g',             category:'Flower',         price:44.99, unitsWk:214, trend:-2,  storeCount:18, listingRequirement:250 }, // declining — set above unitsWk to flag
-  { id:'sku6',  brandId:'b4', name:'GA Tiger Cake 28g',                    category:'Flower',         price:99.99, unitsWk:280, trend:15,  storeCount:26, listingRequirement:12  },
-  { id:'sku7',  brandId:'b4', name:'GA Blue Dream 3.5g',                   category:'Flower',         price:22.99, unitsWk:180, trend:4,   storeCount:24, listingRequirement:15  },
-  { id:'sku8',  brandId:'b5', name:'SHRED Tropic Thunder 7g',              category:'Milled Flower',  price:24.99, unitsWk:420, trend:18,  storeCount:22, listingRequirement:15  },
-  { id:'sku9',  brandId:'b5', name:'SHRED X Rip Strip 3pk',                category:'Pre-roll',       price:14.99, unitsWk:380, trend:22,  storeCount:20, listingRequirement:25  },
-  { id:'sku10', brandId:'b6', name:'Spinach GMO Cookies 3.5g',             category:'Flower',         price:26.99, unitsWk:260, trend:8,   storeCount:25, listingRequirement:15  },
-  { id:'sku11', brandId:'b6', name:'Spinach Atomic Sour Grapefruit Vape',  category:'Vape',           price:34.99, unitsWk:190, trend:5,   storeCount:22, listingRequirement:10  },
-  { id:'sku12', brandId:'b7', name:'Jeeter Baby Jeeter Infused 5pk',       category:'Infused Pre-roll',price:29.99, unitsWk:240, trend:35,  storeCount:15, listingRequirement:25  },
-  { id:'sku13', brandId:'b7', name:'Jeeter XL Infused 1g',                 category:'Infused Pre-roll',price:18.99, unitsWk:160, trend:28,  storeCount:14, listingRequirement:175 }, // near-threshold — set above unitsWk to flag
-  { id:'sku14', brandId:'b8', name:'Grön Pearls Mixed Berry 10pk',         category:'Edible',         price:8.99,  unitsWk:310, trend:14,  storeCount:20, listingRequirement:8   },
-  { id:'sku15', brandId:'b8', name:'Grön Dark Chocolate Bar',              category:'Edible',         price:7.49,  unitsWk:220, trend:10,  storeCount:18, listingRequirement:8   },
-  { id:'sku16', brandId:'b3', name:'Whistler Sour Diesel Vape 0.5g',       category:'Vape',           price:49.99, unitsWk:120, trend:-8,  storeCount:14, listingRequirement:130 }, // declining vape — set above unitsWk to flag
+  { id:'sku1',  brandId:'b1', name:'Driftwood Coast Amnesia Haze 3.5g',      category:'Flower',         price:38.99, unitsWk:342, trend:12,  storeCount:28, listingRequirement:15  },
+  { id:'sku2',  brandId:'b1', name:'Driftwood Coast Harbour 7g',               category:'Flower',         price:72.99, unitsWk:198, trend:6,   storeCount:22, listingRequirement:12  },
+  { id:'sku3',  brandId:'b2', name:'Summit Sun Sunset Sherbert 3.5g',        category:'Flower',         price:28.99, unitsWk:310, trend:9,   storeCount:24, listingRequirement:15  },
+  { id:'sku4',  brandId:'b2', name:'Summit Sun Skunk Haze 3.5g',             category:'Flower',         price:26.99, unitsWk:195, trend:-3,  storeCount:20, listingRequirement:200 }, // declining — set above unitsWk to flag
+  { id:'sku5',  brandId:'b3', name:'Alpine Ridge Bubba Kush 3.5g',             category:'Flower',         price:44.99, unitsWk:214, trend:-2,  storeCount:18, listingRequirement:250 }, // declining — set above unitsWk to flag
+  { id:'sku6',  brandId:'b4', name:'Open Field Tiger Cake 28g',                    category:'Flower',         price:99.99, unitsWk:280, trend:15,  storeCount:26, listingRequirement:12  },
+  { id:'sku7',  brandId:'b4', name:'Open Field Blue Dream 3.5g',                   category:'Flower',         price:22.99, unitsWk:180, trend:4,   storeCount:24, listingRequirement:15  },
+  { id:'sku8',  brandId:'b5', name:'Grinder Co. Tropic Thunder 7g',              category:'Milled Flower',  price:24.99, unitsWk:420, trend:18,  storeCount:22, listingRequirement:15  },
+  { id:'sku9',  brandId:'b5', name:'Grinder Co. Quick Strip 3pk',                category:'Pre-roll',       price:14.99, unitsWk:380, trend:22,  storeCount:20, listingRequirement:25  },
+  { id:'sku10', brandId:'b6', name:'Greenhouse Nine GMO Cookies 3.5g',             category:'Flower',         price:26.99, unitsWk:260, trend:8,   storeCount:25, listingRequirement:15  },
+  { id:'sku11', brandId:'b6', name:'Greenhouse Nine Sour Grapefruit Vape',  category:'Vape',           price:34.99, unitsWk:190, trend:5,   storeCount:22, listingRequirement:10  },
+  { id:'sku12', brandId:'b7', name:'Twister Mini Twister Infused 5pk',       category:'Infused Pre-roll',price:29.99, unitsWk:240, trend:35,  storeCount:15, listingRequirement:25  },
+  { id:'sku13', brandId:'b7', name:'Twister XL Infused 1g',                 category:'Infused Pre-roll',price:18.99, unitsWk:160, trend:28,  storeCount:14, listingRequirement:175 }, // near-threshold — set above unitsWk to flag
+  { id:'sku14', brandId:'b8', name:'Bloom Bites Berry Drops Mixed Berry 10pk',         category:'Edible',         price:8.99,  unitsWk:310, trend:14,  storeCount:20, listingRequirement:8   },
+  { id:'sku15', brandId:'b8', name:'Bloom Bites Dark Chocolate Bar',              category:'Edible',         price:7.49,  unitsWk:220, trend:10,  storeCount:18, listingRequirement:8   },
+  { id:'sku16', brandId:'b3', name:'Alpine Ridge Sour Diesel Vape 0.5g',       category:'Vape',           price:49.99, unitsWk:120, trend:-8,  storeCount:14, listingRequirement:130 }, // declining vape — set above unitsWk to flag
 ];
 
 // samples schema: id, skuId, brandId, storeId, repId, dateOut, cost, revenueGen, status,
@@ -898,13 +898,13 @@ const weeklyRevenue = [
 ];
 
 const promos = [
-  { id:'p1', name:'SHRED Spring Shredder', brandId:'b5', type:'BOGO', storeIds:['s1','s2','s3','s5','s6'], start:'2026-03-15', end:'2026-03-31', budget:2400, expectedLift:18, actualLift:22, status:'active' },
-  { id:'p2', name:'Jeeter Launch Party', brandId:'b7', type:'Launch', storeIds:['s1','s3','s4','s5'], start:'2026-03-20', end:'2026-03-27', budget:3200, expectedLift:35, actualLift:null, status:'active' },
-  { id:'p3', name:'Grön Gummy Giveaway', brandId:'b8', type:'Sample', storeIds:['s1','s2','s3','s5','s6','s9','s10'], start:'2026-03-22', end:'2026-04-05', budget:1800, expectedLift:12, actualLift:null, status:'upcoming' },
-  { id:'p4', name:'Broken Coast 420 Premium', brandId:'b1', type:'Discount', storeIds:['s1','s2','s3','s4','s5','s6','s7','s8'], start:'2026-04-15', end:'2026-04-22', budget:5000, expectedLift:25, actualLift:null, status:'planned' },
-  { id:'p5', name:'GA Value Days', brandId:'b4', type:'Price Drop', storeIds:['s3','s5','s7','s9','s10','s11'], start:'2026-04-01', end:'2026-04-14', budget:1500, expectedLift:15, actualLift:null, status:'planned' },
-  { id:'p6', name:'Tantalus Sungrown Showcase', brandId:'b2', type:'Demo', storeIds:['s1','s2','s4','s6'], start:'2026-03-08', end:'2026-03-14', budget:2000, expectedLift:10, actualLift:14, status:'completed' },
-  { id:'p7', name:'Spinach Vape Week', brandId:'b6', type:'Bundle', storeIds:['s1','s3','s5','s9','s11'], start:'2026-04-07', end:'2026-04-13', budget:1600, expectedLift:12, actualLift:null, status:'planned' },
+  { id:'p1', name:'Grinder Co. Spring Sale', brandId:'b5', type:'BOGO', storeIds:['s1','s2','s3','s5','s6'], start:'2026-03-15', end:'2026-03-31', budget:2400, expectedLift:18, actualLift:22, status:'active' },
+  { id:'p2', name:'Twister Launch Party', brandId:'b7', type:'Launch', storeIds:['s1','s3','s4','s5'], start:'2026-03-20', end:'2026-03-27', budget:3200, expectedLift:35, actualLift:null, status:'active' },
+  { id:'p3', name:'Bloom Bites Gummy Giveaway', brandId:'b8', type:'Sample', storeIds:['s1','s2','s3','s5','s6','s9','s10'], start:'2026-03-22', end:'2026-04-05', budget:1800, expectedLift:12, actualLift:null, status:'upcoming' },
+  { id:'p4', name:'Driftwood Coast 420 Premium', brandId:'b1', type:'Discount', storeIds:['s1','s2','s3','s4','s5','s6','s7','s8'], start:'2026-04-15', end:'2026-04-22', budget:5000, expectedLift:25, actualLift:null, status:'planned' },
+  { id:'p5', name:'Open Field Value Days', brandId:'b4', type:'Price Drop', storeIds:['s3','s5','s7','s9','s10','s11'], start:'2026-04-01', end:'2026-04-14', budget:1500, expectedLift:15, actualLift:null, status:'planned' },
+  { id:'p6', name:'Summit Sun Sungrown Showcase', brandId:'b2', type:'Demo', storeIds:['s1','s2','s4','s6'], start:'2026-03-08', end:'2026-03-14', budget:2000, expectedLift:10, actualLift:14, status:'completed' },
+  { id:'p7', name:'Greenhouse Nine Vape Week', brandId:'b6', type:'Bundle', storeIds:['s1','s3','s5','s9','s11'], start:'2026-04-07', end:'2026-04-13', budget:1600, expectedLift:12, actualLift:null, status:'planned' },
 ];
 
 const shelfShareData = {
@@ -1562,7 +1562,7 @@ function openAddPromo() {
   $('modal-body').innerHTML = `
     <div class="form-group">
       <label class="form-label">Promo Name *</label>
-      <input class="form-control" id="ap-name" placeholder="e.g. SHRED Spring Shredder" />
+      <input class="form-control" id="ap-name" placeholder="e.g. Grinder Co. Spring Sale" />
     </div>
     <div class="form-row">
       <div class="form-group">
@@ -1643,11 +1643,11 @@ function openStoreForm(id) {
     <div class="form-row">
       <div class="form-group">
         <label class="form-label">Store Name *</label>
-        <input class="form-control" id="sf-name" value="${s?.name||''}" placeholder="e.g. Sessions Cannabis Robson"/>
+        <input class="form-control" id="sf-name" value="${s?.name||''}" placeholder="e.g. Halfmoon Cannabis Robson"/>
       </div>
       <div class="form-group">
         <label class="form-label">Chain</label>
-        <input class="form-control" id="sf-chain" value="${s?.chain||''}" placeholder="e.g. Sessions"/>
+        <input class="form-control" id="sf-chain" value="${s?.chain||''}" placeholder="e.g. Halfmoon"/>
       </div>
     </div>
     <div class="form-row">
@@ -1716,11 +1716,11 @@ function openBrandForm(id) {
     <div class="form-row">
       <div class="form-group">
         <label class="form-label">Brand Name *</label>
-        <input class="form-control" id="bf-name" value="${b?.name||''}" placeholder="e.g. Broken Coast"/>
+        <input class="form-control" id="bf-name" value="${b?.name||''}" placeholder="e.g. Driftwood Coast"/>
       </div>
       <div class="form-group">
         <label class="form-label">Logo Initials</label>
-        <input class="form-control" id="bf-logo" value="${b?.logo||''}" maxlength="3" placeholder="e.g. BC"/>
+        <input class="form-control" id="bf-logo" value="${b?.logo||''}" maxlength="3" placeholder="e.g. DC"/>
       </div>
     </div>
     <div class="form-group">
@@ -2017,9 +2017,9 @@ function renderToday() {
   // Recent activity
   const activityItems = [
     {icon:'📋', text:'Visit logged: The Bud Room · Reorder confirmed', time:'2h ago'},
-    {icon:'📦', text:'Sample dropped: 24/7 Flower × 4 units · High-Chews', time:'Yesterday'},
-    {icon:'⚡', text:'Stock alert: Crossroads Cannabis running low', time:'Yesterday'},
-    {icon:'✅', text:'Listing commitment confirmed: Solenity Vape', time:'2 days ago'},
+    {icon:'📦', text:'Sample dropped: Night Shift Flower × 4 units · Chew Co.', time:'Yesterday'},
+    {icon:'⚡', text:'Stock alert: Junction Cannabis running low', time:'Yesterday'},
+    {icon:'✅', text:'Listing commitment confirmed: Solace Vape', time:'2 days ago'},
   ];
   $('today-activity').innerHTML = activityItems.map(a=>`
     <div class="activity-item">
@@ -2057,13 +2057,13 @@ const forecastWeeks = [
 ];
 
 const activities = [
-  {rep:'r1', type:'visit',  store:'s1',  date:'2026-03-18', note:'Restocked Broken Coast & Jeeter. New premium facing secured at front of store.'},
-  {rep:'r2', type:'sample', store:'s3',  date:'2026-03-14', note:'Dropped Jeeter Baby Jeeter 5pk. Buyer Sarah very interested — follow up Mar 21.'},
-  {rep:'r1', type:'visit',  store:'s6',  date:'2026-03-14', note:'Raj confirmed exclusive Spring promo for Grön. Expand edibles shelf Apr 1.'},
-  {rep:'r2', type:'visit',  store:'s4',  date:'2026-03-16', note:'Emma expanding shelf for premium tier. Pitch full Broken Coast lineup next visit.'},
-  {rep:'r3', type:'sample', store:'s8',  date:'2026-03-08', note:'Left Jeeter XL. Noah keen to cross-sell with edibles — potential Grön bundle.'},
-  {rep:'r1', type:'promo',  store:'s2',  date:'2026-03-15', note:'SHRED Spring Shredder live. Store manager excited, running staff training.'},
-  {rep:'r3', type:'visit',  store:'s7',  date:'2026-03-05', note:'Dan needs Q1 data before committing to Spinach reorder. Send sell sheet.'},
+  {rep:'r1', type:'visit',  store:'s1',  date:'2026-03-18', note:'Restocked Driftwood Coast & Twister. New premium facing secured at front of store.'},
+  {rep:'r2', type:'sample', store:'s3',  date:'2026-03-14', note:'Dropped Twister Mini Twister 5pk. Buyer Sarah very interested — follow up Mar 21.'},
+  {rep:'r1', type:'visit',  store:'s6',  date:'2026-03-14', note:'Raj confirmed exclusive Spring promo for Bloom Bites. Expand edibles shelf Apr 1.'},
+  {rep:'r2', type:'visit',  store:'s4',  date:'2026-03-16', note:'Emma expanding shelf for premium tier. Pitch full Driftwood Coast lineup next visit.'},
+  {rep:'r3', type:'sample', store:'s8',  date:'2026-03-08', note:'Left Twister XL. Noah keen to cross-sell with edibles — potential Bloom Bites bundle.'},
+  {rep:'r1', type:'promo',  store:'s2',  date:'2026-03-15', note:'Grinder Co. Spring Sale live. Store manager excited, running staff training.'},
+  {rep:'r3', type:'visit',  store:'s7',  date:'2026-03-05', note:'Dan needs Q1 data before committing to Greenhouse Nine reorder. Send sell sheet.'},
   {rep:'r2', type:'visit',  store:'s9',  date:'2026-03-02', note:'Olivia confirming expansion. Full portfolio pitch opportunity — book for Mar 25.'},
 ];
 
