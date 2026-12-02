@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Ghostweave Intel — BC Cannabis CRM</title>
+<title>Ghostweave Intel CRM</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Syne:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
@@ -369,7 +369,7 @@ input[type=checkbox]{accent-color:var(--green-600);width:13px;height:13px;flex-s
   </div>
   <div class="header-right">
     <button id="units-rev-toggle" onclick="toggleUnitMode()" style="background:var(--stone-700);border:1px solid var(--stone-600);color:var(--stone-200);font-size:11px;padding:4px 10px;border-radius:4px;cursor:pointer;font-family:'DM Mono',monospace;letter-spacing:0.5px;transition:background .12s;touch-action:manipulation;-webkit-tap-highlight-color:transparent">$ REV</button>
-    <span class="header-badge">BC · v1.2</span>
+    <span class="header-badge">v1.2</span>
     <div class="rep-avatar">SM</div>
   </div>
 </header>
@@ -466,7 +466,7 @@ input[type=checkbox]{accent-color:var(--green-600);width:13px;height:13px;flex-s
   <!-- DASHBOARD -->
   <div id="page-dashboard" class="page active">
     <div class="page-header">
-      <div><div class="page-title">Dashboard</div><div class="page-sub">30-day snapshot · British Columbia</div></div>
+      <div><div class="page-title">Dashboard</div><div class="page-sub">30-day snapshot</div></div>
       <div style="display:flex;gap:8px"><button class="btn btn-outline" onclick="window.print()">Export</button><button class="btn btn-primary" onclick="openLogVisit()">+ Log Visit</button></div>
     </div>
     <div class="metrics-row" id="dash-metrics"></div>
@@ -508,7 +508,7 @@ input[type=checkbox]{accent-color:var(--green-600);width:13px;height:13px;flex-s
       <div class="table-wrap"><table><thead><tr><th>Store</th><th>Region</th><th>Tier</th><th>Stock Days</th><th>Rev/Day</th><th>At-Risk Revenue</th><th>Action</th></tr></thead><tbody id="stock-risk-tbody"></tbody></table></div>
     </div>
     <div class="card" style="margin-top:16px;border-left:4px solid var(--red)">
-      <div class="card-title">⚠ Delist Threat — SKUs Below Listing Requirement <span data-tip="SKUs where current weekly sell-through (unitsWk) is below the BCLDB minimum listing requirement. Sustained underperformance risks removal from the provincial catalogue." style="cursor:help;color:var(--stone-400);font-size:10px;font-weight:700;border:1px solid var(--stone-300);border-radius:3px;padding:0 4px">?</span></div>
+      <div class="card-title">⚠ Delist Threat — SKUs Below Listing Requirement <span data-tip="SKUs where current weekly sell-through (unitsWk) is below the distributor's minimum listing requirement. Sustained underperformance risks removal from the provincial catalogue." style="cursor:help;color:var(--stone-400);font-size:10px;font-weight:700;border:1px solid var(--stone-300);border-radius:3px;padding:0 4px">?</span></div>
       <div id="delist-threat-body"></div>
     </div>
   </div>
@@ -541,7 +541,7 @@ input[type=checkbox]{accent-color:var(--green-600);width:13px;height:13px;flex-s
   <!-- STORES -->
   <div id="page-stores" class="page">
     <div class="page-header">
-      <div><div class="page-title">Stores</div><div class="page-sub">All tracked retail locations across BC</div></div>
+      <div><div class="page-title">Stores</div><div class="page-sub">All tracked retail locations</div></div>
       <button class="btn btn-primary" onclick="openStoreForm('')">+ Add Store</button>
     </div>
     <div class="filter-row" id="store-filters"></div>
@@ -551,7 +551,7 @@ input[type=checkbox]{accent-color:var(--green-600);width:13px;height:13px;flex-s
   <!-- CONTACTS -->
   <div id="page-contacts" class="page">
     <div class="page-header">
-      <div><div class="page-title">Contacts</div><div class="page-sub">Budtenders, buyers &amp; store managers</div></div>
+      <div><div class="page-title">Contacts</div><div class="page-sub">Buyers, store staff &amp; managers</div></div>
       <button class="btn btn-primary" onclick="openContactForm('')">+ Add Contact</button>
     </div>
     <div class="filter-row" id="contact-filters"></div>
@@ -732,7 +732,7 @@ input[type=checkbox]{accent-color:var(--green-600);width:13px;height:13px;flex-s
       </div>
       <div class="more-card" onclick="desktopNav('contacts')">
         <div class="more-card-icon"><svg viewBox="0 0 16 16" fill="currentColor"><circle cx="8" cy="5" r="3"/><path d="M2 14c0-3.3 2.7-6 6-6s6 2.7 6 6"/></svg></div>
-        <div><div class="more-card-label">Contacts</div><div class="more-card-sub">Budtenders &amp; buyers</div></div>
+        <div><div class="more-card-label">Contacts</div><div class="more-card-sub">Buyers &amp; store staff</div></div>
       </div>
       <div class="more-card" onclick="desktopNav('reps')">
         <div class="more-card-icon"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M5 8a3 3 0 100-6 3 3 0 000 6z"/></svg></div>
@@ -755,7 +755,7 @@ input[type=checkbox]{accent-color:var(--green-600);width:13px;height:13px;flex-s
         <div><div class="more-card-label">Promo Calendar</div><div class="more-card-sub">Promotions &amp; lift</div></div>
       </div>
     </div>
-    <div style="margin-top:20px;text-align:center;font-size:11px;color:var(--stone-400);font-family:'DM Mono',monospace">Ghostweave Intel · v1.2 · BC</div>
+    <div style="margin-top:20px;text-align:center;font-size:11px;color:var(--stone-400);font-family:'DM Mono',monospace">Ghostweave Intel · v1.2</div>
   </div>
 
 </main>
@@ -1957,7 +1957,7 @@ function renderToday() {
 
   $('today-greeting-block').innerHTML = `
     <div class="today-greeting">Good ${now.getHours()<12?'morning':now.getHours()<17?'afternoon':'evening'}, Scott</div>
-    <div class="today-sub">${dateStr} · BC Territory</div>`;
+    <div class="today-sub">${dateStr} · Sales territory</div>`;
 
   // Sort stores by priority score (reuse route planner logic)
   function priorityScore(s) {
